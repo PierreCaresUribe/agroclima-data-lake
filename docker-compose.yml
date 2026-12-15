@@ -1,0 +1,10 @@
+services:
+  pipeline:
+    build: .
+    volumes:
+      - ./data:/app/data
+    command: python -m src.pipeline
+
+  tests:
+    build: .
+    command: pytest -v
